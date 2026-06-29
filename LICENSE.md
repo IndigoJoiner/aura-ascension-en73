@@ -1,4 +1,4 @@
-#  
+#  professional Script for aura ascension offers the most advanced aura ascension Script, with silent aim and auto-collect. Perfect for dominating any
 
 
 
